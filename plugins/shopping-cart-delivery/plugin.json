@@ -1,0 +1,10 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "shopping-cart-delivery",
+  "version": "1.0.0",
+  "description": "Shared agents and skills for delivering the shopping cart across the UI and API repositories",
+  "author": {
+    "name": "Shopping Cart Engineering"
+  },
+  "keywords": ["shopping-cart", "frontend", "backend", "integration-testing"]
+}

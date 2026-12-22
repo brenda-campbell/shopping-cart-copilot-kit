@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "shopping-cart-kit": {
+      "source": {
+        "source": "github",
+        "repo": "brenda-campbell/shopping-cart-copilot-kit"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "shopping-cart-delivery@shopping-cart-kit": true
+  }
+}

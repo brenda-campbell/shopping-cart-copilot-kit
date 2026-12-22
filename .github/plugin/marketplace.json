@@ -1,0 +1,18 @@
+{
+  "name": "shopping-cart-kit",
+  "owner": {
+    "name": "Shopping Cart Engineering"
+  },
+  "metadata": {
+    "description": "Shared custom agents and skills for the shopping cart UI and API repositories",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "shopping-cart-delivery",
+      "description": "Frontend, backend and integration-testing agents with shared API contract and test-planning skills",
+      "version": "1.0.0",
+      "source": "./plugins/shopping-cart-delivery"
+    }
+  ]
+}
